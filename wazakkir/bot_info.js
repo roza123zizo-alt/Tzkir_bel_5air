@@ -1,0 +1,1 @@
+window.BOT_USERNAME = "";
